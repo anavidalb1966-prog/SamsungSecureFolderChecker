@@ -1,4 +1,4 @@
-e22fd3006895aef4521b4e6dfc1e90c3d284d1e9# Introduction
+See22fd3006895aef4521b4e6dfc1e90c3d284d1e9# Introduction
 I suspected that additional information might be included in the intent used to launch the app. Through debugging, I discovered that a bundle named `activity_options` is passed as this additional information.
 
 While investigating the values in this bundle, I found that the key `android:activity.packageName` contains the value `com.samsung.knox.securefolder`.
