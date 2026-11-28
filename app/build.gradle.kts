@@ -1,4 +1,4 @@
-plugins {
+Seplugins {
     alias(libs.plugins.androidApplication)
     alias(libs.plugins.jetbrainsKotlinAndroid)
 }
